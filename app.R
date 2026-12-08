@@ -97,7 +97,9 @@ ui <- page_navbar(
          ")#HTML
     ),#tags$script
     tags$link(
-      rel = "shortcut icon", href = "favicon.svg"
+      rel = "icon", 
+      type = "image/svg+xml",
+      href = "favicon.svg"
     )#tags$link
   ), #$tags$head
   
