@@ -39,6 +39,11 @@ jobs:
         run: |
           shinylive::export(".", "_site", exclude = c("scripts"))
 
+      - name: Add favicon to exported site
+        run: |
+          cp favicon.svg site/favicon.svg
+          sed -i 's|</head>|<link rel="icon" type="image/svg+xml" href="./favicon.svg" />\n</head>|' site/index.html
+
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
 
